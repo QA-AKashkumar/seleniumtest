@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [CrossBrowserTesting Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="TestOnChrome(failed)">
+    <parameter name="browserName" value="chrome"/>
+    <parameter name="Url" value="https://www.facebook.com"/>
+    <classes>
+      <class name="testNg.DataProvide">
+        <methods>
+          <include name="loginFacebook"/>
+          <include name="openBrowser"/>
+        </methods>
+      </class> <!-- testNg.DataProvide -->
+    </classes>
+  </test> <!-- TestOnChrome(failed) -->
+</suite> <!-- Failed suite [CrossBrowserTesting Suite] -->
